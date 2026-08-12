@@ -1,0 +1,116 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python Packages
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+sql_app.db
+
+# SQL Files
+*.session.sql
+
+# Logs
+*.log
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ==========================
+# Next.js / React
+# ==========================
+node_modules/
+.next/
+out/
+.turbo/
+.vercel/
+tsconfig.tsbuildinfo
+
+# Package Manager Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================
+# Uploads
+# ==========================
+uploads/
+backend/uploads/
+frontend/public/uploads/
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# Operating System
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ==========================
+# Odoo
+# ==========================
+odoo.log
+
+# ==========================
+# Alembic
+# ==========================
+alembic/versions/__pycache__/
+
+# ==========================
+# Misc
+# ==========================
+*.pid
+
+# ==========================
+# Project Specific Ignores
+# ==========================
+opencode/
+scratch/
+replace*.py

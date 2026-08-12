@@ -1,0 +1,76 @@
+{
+  "finance_payroll": {
+    "name": "Finance & Payroll",
+    "description": "Payroll processing, expense tracking, and financial reporting",
+    "price_monthly": 1000.0,
+    "price_yearly": 9990.0,
+    "icon": "\ud83d\udcb0",
+    "category": "Finance",
+    "is_active": true
+  },
+  "inventory_control": {
+    "name": "Inventory Control",
+    "description": "Stock management, products, and warehouse tracking",
+    "price_monthly": 799,
+    "price_yearly": 7990,
+    "icon": "\ud83d\udce6",
+    "category": "Operations"
+  },
+  "sales_orders": {
+    "name": "Sales & Orders",
+    "description": "Order management, billing, and customer management",
+    "price_monthly": 799,
+    "price_yearly": 7990,
+    "icon": "\ud83d\uded2",
+    "category": "Operations"
+  },
+  "project_management": {
+    "name": "Project Management",
+    "description": "Project tracking, task assignments, and team collaboration",
+    "price_monthly": 699,
+    "price_yearly": 6990,
+    "icon": "\ud83d\udccb",
+    "category": "Productivity"
+  },
+  "communication": {
+    "name": "Communication",
+    "description": "Internal chat, announcements, and team messaging",
+    "price_monthly": 499,
+    "price_yearly": 4990,
+    "icon": "\ud83d\udcac",
+    "category": "Productivity"
+  },
+  "ai_insights": {
+    "name": "AI Insights",
+    "description": "Performance analytics, demand forecasting, and anomaly detection",
+    "price_monthly": 1499.0,
+    "price_yearly": 14990.0,
+    "icon": "\ud83e\udd16",
+    "category": "Intelligence"
+  },
+  "education_module": {
+    "name": "Education Module",
+    "description": "School and college management, students, exams, and fees",
+    "price_monthly": 1299,
+    "price_yearly": 12990,
+    "icon": "\ud83c\udf93",
+    "category": "Vertical"
+  },
+  "manufacturing_module": {
+    "name": "Manufacturing Module",
+    "description": "Production lines, supply chain, and quality control",
+    "price_monthly": 1299,
+    "price_yearly": 12990,
+    "icon": "\ud83c\udfed",
+    "category": "Vertical"
+  },
+  "healthcare_module": {
+    "name": "Healthcare Module",
+    "description": "Patient records, appointments, and billing",
+    "price_monthly": 1299,
+    "price_yearly": 12990,
+    "icon": "\ud83c\udfe5",
+    "category": "Vertical",
+    "is_active": false
+  }
+}

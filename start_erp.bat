@@ -1,0 +1,16 @@
+@echo off
+echo Starting Intelicore ERP System...
+
+echo Starting Backend Server...
+cd /d "C:\W\MCA\s4\Intelicore ERP\backend"
+start "Intelicore ERP Backend" cmd /k "..\.venv\Scripts\activate.bat && uvicorn main:app --port 8000 --reload"
+
+echo Starting Frontend Server...
+cd /d "C:\W\MCA\s4\Intelicore ERP\frontend"
+start "Intelicore ERP Frontend" cmd /k "npm run dev"
+
+echo Waiting for servers to initialize...
+timeout /t 4 /nobreak >nul
+
+echo Opening the site...
+start http://localhost:3000
