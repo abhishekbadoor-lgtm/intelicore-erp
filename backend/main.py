@@ -62,12 +62,20 @@ try:
 except Exception as e:
     print("Schema migration warning:", e)
 
+import os
+
 app = FastAPI(title="AI-Enhanced ERP System API")
 
 # Configure CORS for Next.js frontend
+origins_env = os.getenv("CORS_ORIGINS", "")
+origins = ["http://localhost:3000", "http://127.0.0.1:3000"]
+if origins_env:
+    origins.extend([o.strip() for o in origins_env.split(",") if o.strip()])
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    allow_origins=origins,
+    allow_origin_regex="https://.*\\.vercel\\.app",  # Automatically allow Vercel previews & production
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
